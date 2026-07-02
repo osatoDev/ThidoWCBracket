@@ -1,0 +1,13 @@
+<svg width="320" height="80" viewBox="0 0 320 80" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Thido 2026 World Cup Bracket</title>
+  <desc id="desc">An original trophy and tournament bracket mark beside the Thido name.</desc>
+  <rect x="2" y="2" width="76" height="76" rx="22" fill="#D9FF57"/>
+  <path d="M25 22H55V30H44V56H36V30H25V22Z" fill="#071A14"/>
+  <path d="M18 18V33C18 39.6 22.8 45 29 46" stroke="#071A14" stroke-width="4" stroke-linecap="round"/>
+  <path d="M62 18V33C62 39.6 57.2 45 51 46" stroke="#071A14" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="18" cy="18" r="3" fill="#FF6B4A"/>
+  <circle cx="62" cy="18" r="3" fill="#FF6B4A"/>
+  <path d="M33 59H47" stroke="#071A14" stroke-width="4" stroke-linecap="round"/>
+  <text x="96" y="44" fill="#F7F4EA" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="800" letter-spacing="1">THIDO</text>
+  <text x="98" y="62" fill="#91A39A" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.9">2026 WORLD CUP BRACKET</text>
+</svg>
