@@ -1,4 +1,4 @@
-# Thido World Cup Bracket
+# ThidoWCBracket
 
 A mobile-friendly 2026 World Cup knockout bracket with progressive email entry, a global leaderboard, automatic result scoring, and post-match progress emails.
 

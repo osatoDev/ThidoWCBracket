@@ -6,16 +6,11 @@ import { Moon, Sun } from "lucide-react";
 type Theme = "dark" | "light";
 
 export function ThemeToggle() {
-  const [theme, setTheme] = useState<Theme>("dark");
+  const [theme, setTheme] = useState<Theme>("light");
 
   useEffect(() => {
-    const saved = window.localStorage.getItem("thido-theme");
-    const preferred: Theme =
-      saved === "light" || saved === "dark"
-        ? saved
-        : window.matchMedia("(prefers-color-scheme: light)").matches
-          ? "light"
-          : "dark";
+    const saved = window.localStorage.getItem("thidowcbracket-theme");
+    const preferred: Theme = saved === "dark" ? "dark" : "light";
     document.documentElement.dataset.theme = preferred;
     queueMicrotask(() => setTheme(preferred));
   }, []);
@@ -23,7 +18,7 @@ export function ThemeToggle() {
   function toggleTheme() {
     const next: Theme = theme === "dark" ? "light" : "dark";
     document.documentElement.dataset.theme = next;
-    window.localStorage.setItem("thido-theme", next);
+    window.localStorage.setItem("thidowcbracket-theme", next);
     setTheme(next);
   }
 

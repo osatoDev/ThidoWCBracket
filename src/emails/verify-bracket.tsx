@@ -22,7 +22,7 @@ export default function VerifyBracketEmail({
       <Preview>One click and your 2026 World Cup picks are official.</Preview>
       <Body style={styles.body}>
         <Container style={styles.container}>
-          <Text style={styles.eyebrow}>THIDO · 2026 WORLD CUP</Text>
+          <Text style={styles.eyebrow}>THIDOWCBRACKET · 2026 WORLD CUP</Text>
           <Heading style={styles.heading}>Confirm your bracket</Heading>
           <Text style={styles.copy}>
             Nice picks, {username}. Confirm this email address to make your bracket eligible for the global leaderboard.

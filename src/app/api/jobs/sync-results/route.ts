@@ -134,7 +134,7 @@ export async function GET(request: Request) {
 
     const { data, error } = await getResend().emails.send(
       {
-        from: process.env.EMAIL_FROM ?? "Thido <onboarding@resend.dev>",
+        from: process.env.EMAIL_FROM ?? "ThidoWCBracket <onboarding@resend.dev>",
         to: recipient.email,
         subject: `${correct ? "Correct pick" : "Bracket update"} · ${fixture}`,
         react: MatchProgressEmail({

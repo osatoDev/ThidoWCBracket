@@ -39,7 +39,7 @@ export default async function VerifyPage({
   return (
     <main className="auth-page">
       <Card className="auth-card verification-card">
-        <Image src="/thido-mark.svg" width={72} height={72} alt="Thido" />
+        <Image src="/thido-mark.svg" width={72} height={72} alt="ThidoWCBracket" />
         {verified ? <CheckCircle2 className="verification-success" size={34} /> : <CircleAlert className="verification-error" size={34} />}
         <h1>{verified ? "Your bracket is official." : "This link is no longer valid."}</h1>
         <p>

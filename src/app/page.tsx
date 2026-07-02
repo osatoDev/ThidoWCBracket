@@ -12,7 +12,10 @@ export default function Home() {
         <Leaderboard />
 
         <footer>
-          <Image src="/thido-logo.svg" width={180} height={45} alt="Thido" />
+          <span className="footer-brand">
+            <Image className="theme-logo theme-logo-dark" src="/thido-logo.svg" width={200} height={50} alt="ThidoWCBracket" />
+            <Image className="theme-logo theme-logo-light" src="/thido-logo-light.svg" width={200} height={50} alt="ThidoWCBracket" />
+          </span>
           <p>2026 World Cup predictions. Made for the beautiful game.</p>
           <div><a href="#">Privacy</a><a href="#">Rules</a><a href="#">Contact</a></div>
         </footer>

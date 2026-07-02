@@ -97,7 +97,7 @@ function MatchCard({
         {match.status === "completed" ? (
           <span className="result-pill">FT {match.score ?? ""}</span>
         ) : resultPending ? (
-          <span className="pending-pill"><Clock3 size={10} /> Syncing</span>
+          <span className="pending-pill"><Clock3 size={10} /> Result pending</span>
         ) : (
           <span>{formatKickoff(match.kickoff)}</span>
         )}

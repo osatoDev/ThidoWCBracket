@@ -100,7 +100,7 @@ export async function POST(request: Request) {
     const verificationUrl = `${appUrl}/verify?token=${encodeURIComponent(rawToken)}`;
     const { error } = await getResend().emails.send(
       {
-        from: process.env.EMAIL_FROM ?? "Thido <onboarding@resend.dev>",
+        from: process.env.EMAIL_FROM ?? "ThidoWCBracket <onboarding@resend.dev>",
         to: normalizedEmail,
         subject: "Confirm your 2026 World Cup bracket",
         react: VerifyBracketEmail({

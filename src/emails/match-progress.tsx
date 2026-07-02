@@ -38,7 +38,7 @@ export default function MatchProgressEmail({
       <Preview>{correct ? `Nice pick, ${username}.` : "Your bracket update is in."} See your new rank.</Preview>
       <Body style={styles.body}>
         <Container style={styles.container}>
-          <Text style={styles.eyebrow}>THIDO · MATCH REPORT</Text>
+          <Text style={styles.eyebrow}>THIDOWCBRACKET · MATCH REPORT</Text>
           <Heading style={styles.heading}>{correct ? "That one landed." : "The bracket moves on."}</Heading>
           <Text style={styles.copy}>
             {fixture} finished <strong>{result}</strong>. Your pick was {correct ? "correct" : "not quite this time"}.
@@ -64,7 +64,7 @@ export default function MatchProgressEmail({
             Open my bracket
           </Button>
           <Hr style={styles.hr} />
-          <Text style={styles.footer}>You can turn match emails off from your Thido profile.</Text>
+          <Text style={styles.footer}>You can turn match emails off from your ThidoWCBracket profile.</Text>
         </Container>
       </Body>
     </Html>
